@@ -1,4 +1,4 @@
-On 4th February, 2026 we were greeting with this:
+On 4th February, 2026 we were greeted with this:
 
 ![ukmsd_shutdown](https://github.com/user-attachments/assets/fb2e4359-a95c-40f2-acd6-8e5e85e2e241)
 
